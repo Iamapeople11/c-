@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Fibonacci.vcxproj" Id="3bfced96-7bfb-485c-9e97-aa393074eae4" />
+</Solution>

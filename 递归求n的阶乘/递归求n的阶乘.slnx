@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="递归求n的阶乘.vcxproj" Id="38726407-4dc3-4f5b-930a-24da9b86e175" />
+</Solution>
